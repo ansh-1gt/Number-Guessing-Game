@@ -106,6 +106,7 @@ Through this project, I practiced:
 
 - GitHub: [ansh-1gt](https://github.com/ansh-1gt)
 - LinkedIn: [Ansh Gujar](https://linkedin.com/in/anshgujar)
+- Portfolio: [Ansh Gujar](https://ansh-portfolio-liart-iota.vercel.app/)
 
 ---
 
